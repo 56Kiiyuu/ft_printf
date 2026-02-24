@@ -3,8 +3,13 @@
 # ft_printf
 
 ## Description
-
-ft_printf should working like printf in stdio.h
+The goal of this project is pretty straightforward. You will recode printf().
+You will mainly learn about using a variable number of arguments
 
 ## Instruction
--make
+- `make`
+- create a main.c for testing ft_printf
+
+## Ressources
+- Gitbook : ft_printf guidelines
+- variadic functions manual pages
